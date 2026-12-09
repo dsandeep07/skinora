@@ -1,0 +1,13 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #344638;
+  background: #F7F5EF;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}

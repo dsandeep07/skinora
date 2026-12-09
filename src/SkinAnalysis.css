@@ -1,0 +1,112 @@
+
+.analysis-page {
+  min-height: 100vh;
+  background: #F7F5EF;
+  padding: 55px 20px;
+  font-family: Arial, sans-serif;
+  color: #344638;
+}
+
+.analysis-container {
+  max-width: 720px;
+  margin: auto;
+}
+
+.analysis-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.analysis-header h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+  color: #344638;
+}
+
+.analysis-header p {
+  color: #777;
+  font-size: 16px;
+}
+
+.analysis-card {
+  background: #FFFFFF;
+  padding: 28px;
+  border-radius: 18px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 20px rgba(52, 70, 56, 0.06);
+}
+
+.analysis-card label {
+  display: block;
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.analysis-card select {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #D9D5C9;
+  border-radius: 10px;
+  background: #F7F5EF;
+  color: #344638;
+  font-size: 15px;
+  outline: none;
+}
+
+.analysis-card select:focus {
+  border-color: #82947A;
+}
+
+.analysis-button {
+  width: 100%;
+  padding: 17px;
+  background: #526B55;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.analysis-button:hover {
+  background: #344638;
+}
+
+@media (max-width: 600px) {
+  .analysis-header h1 {
+    font-size: 29px;
+  }
+
+  .analysis-card {
+    padding: 22px;
+  }
+}
+
+/* SKINORA Profile Dashboard */
+
+.analysis-card {
+  background: #f8f5ed;
+  border: 1px solid #e5e0d4;
+  border-radius: 16px;
+  padding: 25px;
+  margin-top: 22px;
+  box-shadow: 0 5px 18px rgba(50, 70, 50, 0.06);
+}
+
+.analysis-card h2 {
+  color: #526b50;
+  margin-bottom: 18px;
+}
+
+.analysis-card p {
+  color: #514f46;
+  margin: 12px 0;
+  line-height: 1.7;
+}
+
+.analysis-card strong {
+  color: #354d36;
+}
